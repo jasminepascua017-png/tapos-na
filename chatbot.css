@@ -1,0 +1,116 @@
+/* === Chatbot Floating Button === */
+#chatbotIcon {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #007bff;
+  color: white;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, background 0.2s ease;
+  z-index: 10000;
+}
+#chatbotIcon:hover {
+  transform: scale(1.1);
+  background: #0056b3;
+}
+
+/* === Chatbot Container === */
+#chatbotContainer {
+  position: fixed;
+  bottom: 100px;
+  right: 25px;
+  width: 340px;
+  height: 450px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  flex-direction: column;
+  overflow: hidden;
+  display: none;
+  z-index: 10001;
+}
+
+/* hidden state */
+.hidden {
+  display: none !important;
+}
+
+/* Header */
+#chatbotHeader {
+  background: #007bff;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  position: relative;
+}
+#chatbotHeader #closeChat {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+}
+
+/* Messages */
+#chatbotMessages {
+  flex: 1;
+  padding: 10px;
+  background: #f9f9f9;
+  overflow-y: auto;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+}
+.chat-user, .chat-bot {
+  margin: 6px 0;
+  padding: 8px 10px;
+  border-radius: 12px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+.chat-user {
+  align-self: flex-end;
+  background: #007bff;
+  color: white;
+}
+.chat-bot {
+  align-self: flex-start;
+  background: #e0e0e0;
+  color: #333;
+}
+
+/* Input area */
+#chatbotInputArea {
+  display: flex;
+  border-top: 1px solid #ddd;
+  padding: 8px;
+  background: #fff;
+}
+#chatbotInput {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+#chatbotSend {
+  margin-left: 8px;
+  padding: 8px 14px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+#chatbotSend:hover {
+  background: #0056b3;
+}
